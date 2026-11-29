@@ -110,8 +110,8 @@ export default function About() {
                 model you can rerun, a method you can repeat, or a memo that answers the question.
               </p>
               <p>
-                We take only what we can staff properly, and we do not wrap a straightforward
-                problem in an advisory layer. That limit is the point.
+                We take on only work we can do properly, and we do not dress a straightforward
+                problem up as a larger one. Those limits are the point.
               </p>
             </div>
           </div>
@@ -139,10 +139,9 @@ export default function About() {
                   file. Statements, audit preparation, IFRS questions, and the numbers behind a deal.
                 </p>
                 <p style={{ marginBottom: 30 }}>
-                  That is on purpose. Reporting work goes wrong when responsibility is spread
-                  thin: one person prepares, another reviews, a third holds the relationship, and
-                  nobody is close enough to the detail. Here the person you speak to forms the view
-                  and does the work.
+                  That is on purpose. Reporting work goes wrong when the judgement and the detail
+                  sit with different people, and the client only meets one of them. Here the
+                  person you speak to forms the view and does the work.
                 </p>
                 <div className="dft-facts">
                   {FACTS.map(([label, value], i) => (
@@ -181,11 +180,11 @@ export default function About() {
             {/* The print flier from design/collateral/flier, served from public/.
                 Same pattern as the checklist downloads on the Knowledge pages. */}
             <div className="dft-download">
-              <span className="dft-label">The practice on one page</span>
-              <h3>The one-page flier</h3>
+              <span className="dft-label">Download</span>
+              <h3>The practice on one page</h3>
               <p>
-                The four lines of work, what each one leaves you with, the four commitments and
-                the scope address, on one sheet. A4 for print and PDF; A5 for the pocket.
+                The four lines of work, what each leaves you with, our four commitments, and how
+                to start a scope. A4 to print; A5 to carry.
               </p>
               <div className="dft-download-actions">
                 <a className="dft-btn-sm" href="/daftar-advisory-flier-a4.pdf" download>
@@ -204,11 +203,11 @@ export default function About() {
             <h2 className="dft-h2-sm">Start with the facts of the situation.</h2>
             <div>
               <p>
-                Describe it as you would to a colleague. Within two working days we say what the
-                scope is, what decision it turns on, and whether it is work for us or for someone
-                else.
+                Three questions give you a draft scope outline on the spot. Send it, and within
+                two working days we reply with what the work turns on and whether it is work for
+                us or for someone else.
               </p>
-              <Link className="dft-btn dft-btn-light" href="/scope">Open the scope builder</Link>
+              <Link className="dft-btn dft-btn-light" href="/scope">Build a scope outline</Link>
             </div>
           </div>
         </section>
