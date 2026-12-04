@@ -101,7 +101,7 @@ export const TIMING = [
     code: "T2",
     label: "Urgent",
     duration: "A first pass inside one week",
-    next: "Send it today. We take urgent work only when we can staff it.",
+    next: "Send it today. We take urgent work only when we can give it proper time.",
   },
 ] as const;
 
@@ -207,7 +207,7 @@ export const STEPS = [
   {
     num: "01",
     title: "A short call",
-    body: "Twenty minutes, and a straight answer on whether to take it.",
+    body: "We discuss what you need to decide and whether we can help.",
   },
   {
     num: "02",
