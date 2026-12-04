@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SiteHeader, SiteFooter, Eyebrow } from "../_components/SiteChrome";
+import { SERVICE_PAGES } from "../_data/service-pages";
 import { SERVICE_ORDER, SERVICES, FAQ } from "../_data/practice";
 import { ESTABLISHED_YEAR } from "../_data/site";
 import "./home.css";
@@ -131,12 +132,12 @@ export default function Home() {
             <div className="dft-home-service-grid">
               {SERVICE_ORDER.map((key) => (
                 <article className="dft-home-service-card" key={key}>
-                  <Link href={`/scope?service=${key}`} aria-label={`Scope this service: ${SERVICES[key].label}`}>
+                  <Link href={SERVICE_PAGES[key].path}>
                     <code>{SERVICES[key].ref}</code>
                     <h3>{SERVICES[key].label}</h3>
                     <p>{SERVICES[key].blurb}</p>
                     <div className="dft-home-service-action">
-                      Scope this <span aria-hidden="true">↗</span>
+                      See the service <span aria-hidden="true">↗</span>
                     </div>
                   </Link>
                 </article>
