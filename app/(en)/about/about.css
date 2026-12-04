@@ -79,6 +79,11 @@
   margin-top: 20px;
 }
 
+.dft-about-profile .dft-about-note {
+  margin-top: 16px;
+  color: var(--body);
+}
+
 .dft-about-profile .dft-actions {
   margin-top: 22px;
 }

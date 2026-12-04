@@ -101,7 +101,7 @@ export const TIMING = [
     code: "T2",
     label: "Urgent",
     duration: "A first pass inside one week",
-    next: "Send it today. We take urgent work only when we can staff it.",
+    next: "Send it today. We take urgent work only when we can give it proper time.",
   },
 ] as const;
 

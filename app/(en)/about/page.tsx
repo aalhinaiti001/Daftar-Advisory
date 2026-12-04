@@ -124,6 +124,12 @@ export default function About() {
                 You discuss the evidence with the person who prepares the answer, and you keep
                 the working file after handover.
               </p>
+              <p className="dft-about-note">
+                That is on purpose. Reporting work goes wrong when the judgement and the detail
+                sit with different people, and the client only meets one of them. We take on only
+                work we can do properly, and we do not dress a straightforward problem up as a
+                larger one.
+              </p>
               <div className="dft-actions">
                 <a className="dft-btn-sm" href={"mailto:" + EMAIL}>Email Ahmad</a>
                 <a className="dft-btn-sm" href={LINKEDIN} rel="me noopener" target="_blank">LinkedIn profile</a>
@@ -159,8 +165,11 @@ export default function About() {
         <section id="flier" className="dft-section dft-section-about">
           <div className="dft-wrap">
             <div className="dft-download">
-              <h2 className="dft-h2-sm">Daftar on one page</h2>
-              <p>A printable overview of our services, what we deliver, and how we work.</p>
+              <h2 className="dft-h2-sm">The practice on one page</h2>
+              <p>
+                The four lines of work, what each leaves you with, our four commitments, and how
+                to start a scope. A4 to print; A5 to carry.
+              </p>
               <div className="dft-download-actions">
                 <a className="dft-btn-sm" href="/daftar-advisory-flier-a4.pdf" download>
                   Download A4 (PDF)
@@ -175,10 +184,14 @@ export default function About() {
 
         <section className="dft-section dft-section-about dft-section-dark">
           <div className="dft-wrap dft-close-split">
-            <h2 className="dft-h2-sm">What does the work need to answer?</h2>
+            <h2 className="dft-h2-sm">Start with the facts of the situation.</h2>
             <div>
-              <p>Tell us the question, what’s on file, and when you need an answer.</p>
-              <Link className="dft-btn dft-btn-light" href="/scope">Open the scope builder</Link>
+              <p>
+                Three questions give you a draft scope outline on the spot. Send it, and within
+                two working days we reply with what the work turns on and whether it is work for
+                us or for someone else.
+              </p>
+              <Link className="dft-btn dft-btn-light" href="/scope">Build a scope outline</Link>
             </div>
           </div>
         </section>
